@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Customized Google Phone</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f7fa;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        .container {
+            text-align: center;
+            width: 95%; /* Adjust width for phones */
+        }
+
+        .logo {
+            font-size: 30px; /* Reduced font size for mobile */
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .g { color: #4285F4; }
+        .o1 { color: #EA4335; }
+        .o2 { color: #FBBC05; }
+        .g2 { color: #4285F4; }
+        .l { color: #34A853; }
+        .e { color: #EA4335; }
+
+        .search-box {
+            position: relative;
+            max-width: 400px; /* Adjusted max width for phones */
+            margin: 0 auto;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px 15px; /* Adjust padding for mobile */
+            font-size: 14px; /* Reduced font size for mobile */
+            border: none;
+            border-radius: 20px; /* Adjust border radius for mobile */
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input[type="text"]:focus {
+            box-shadow: 0 2px 15px rgba(0,0,0,0.2);
+        }
+
+        .buttons {
+            margin-top: 20px;
+        }
+
+        button {
+            background: #fff;
+            border: 1px solid #fff;
+            padding: 8px 15px; /* Adjust padding for mobile */
+            margin: 3px;
+            border-radius: 5px;
+            cursor: pointer;
+            color: #555;
+            transition: 0.2s;
+            font-size: 12px; /* Reduced font size for mobile */
+        }
+
+        button:hover {
+            border: 1px solid #c6c6c6;
+            color: #222;
+        }
+
+        /* Adjustments for smaller screens */
+        @media only screen and (max-width: 600px) {
+            .logo {
+                font-size: 24px;
+            }
+            input[type="text"] {
+                font-size: 12px;
+            }
+            button {
+                font-size: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">
+            <span class="g">G</span><span class="o1">o</span><span class="o2">o</span><span class="g2">g</span><span class="l">l</span><span class="e">e</span>
+        </div>
+
+        <form action="https://www.google.com/search" method="GET">
+            <div class="search-box">
+                <input type="text" name="q" placeholder="Search Google..." required>
+            </div>
+            
+            <div class="buttons">
+                <button type="submit">Search</button>
+                <button type="button">I'm Feeling Lucky</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
